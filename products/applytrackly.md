@@ -2,7 +2,7 @@
 
 # ApplyTrackly
 
-**Status:** Private build · **Live demo:** None · **Platforms:** Chrome extension
+**Status:** Not yet in the Chrome Web Store · **Live demo:** None · **Platforms:** Chrome extension
 
 ApplyTrackly is a local-first Chrome extension for saving job postings and tracking applications. It has no account, no server and no telemetry. Everything stays in the browser.
 
