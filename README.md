@@ -38,7 +38,7 @@ The source code is private. These pages describe the products for reading. They 
       <img src="assets/applytrackly-card.svg" alt="ApplyTrackly" width="100%">
       <h3>ApplyTrackly</h3>
       <p>A local-first Chrome extension for saving jobs and tracking applications on a Kanban board. Imports are previewed first and can be re-run without creating duplicates.</p>
-      <p><b>Private build</b> · No public demo · <a href="products/applytrackly.md">Case study</a></p>
+      <p><b>Not yet in the Chrome Web Store</b> · No public demo · <a href="products/applytrackly.md">Case study</a></p>
     </td>
     <td width="50%" valign="top"></td>
   </tr>
